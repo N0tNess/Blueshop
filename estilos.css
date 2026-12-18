@@ -1,0 +1,172 @@
+/* ESTILO GENERAL */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #eaf4ff;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CABECERA */
+
+header {
+    background-color: #164b7a;
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Encaso de movil */
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column; 
+    text-align: center;
+  }
+}
+
+
+/* MENU */
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* CONTENIDO */
+
+main {
+    padding: 30px;
+    flex: 1;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    color: #1c609c;
+}
+
+
+/* CATALOGO */
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+
+/* TARJETAS */
+
+.juego {
+    background-color: #fcfcfc;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}
+
+.juego img {
+    width: 100%;
+}
+
+.juego h3 {
+    color: #1c609c;
+}
+
+.precio {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* BOTONES */
+
+button {
+    background-color: #164b7a;
+    color: white;
+
+    border: none;
+
+    padding: 10px 15px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b7dc9;
+}
+
+
+/* CARRITO */
+
+#carrito {
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+#listaCarrito li {
+    margin-bottom: 10px;
+}
+
+
+/* BIBLIOTECA */
+
+#biblioteca {
+    background-color: white;
+    min-height: 300px;
+    padding: 20px;
+    border-radius: 10px;
+}
+#listaBiblioteca {
+    list-style-type: none;
+    padding: 0;
+}
+
+#listaBiblioteca li {
+    margin-bottom: 10px;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 5px;
+
+}
+/* FOOTER */
+
+footer {
+    background-color: #164b7a;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}

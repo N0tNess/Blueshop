@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tienda de Videojuegos</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header>
+        <h1>BlueShop</h1>
+
+        <nav>
+            <a href="#home">Inicio</a>
+            <a href="biblioteca.html">Biblioteca</a>
+            <a href="carrito.html">Carrito</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <main>
+
+        <section id="home">
+
+            <h2>Videojuegos</h2>
+
+            <div class="catalogo">
+
+                <div class="juego">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172" alt="Resident Evil Requiem">
+
+                    <h3>Resident Evil Requiem</h3>
+
+                    <p>Un juego de terror psicológico que te sumerge en un mundo oscuro y peligroso.</p>
+
+                    <p>Género: Terror</p>
+
+                    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+                    <p class="precio">69.99 €</p>
+
+                    <button onclick="añadirCarrito('Resident Evil Requiem', 69.69)">
+                        Añadir al carrito
+                    </button>
+                </div>
+
+
+                <div class="juego">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyYavpuhtiXvCtXHUhIxJ6lP-Jjuhj18BCMy_pt-vh78qmzbha8xlV9D-B&s=10" alt="FIFA">
+
+                    <h3>FIFA 26</h3>
+
+                    <p>Disfruta del fútbol con tus equipos favoritos.</p>
+
+                    <p>Género: Deportes</p>
+
+                    <p>Valoración: ⭐⭐⭐⭐</p>
+
+                    <p class="precio">49.99 €</p>
+
+                    <button onclick="añadirCarrito('FIFA 26', 49.99)">
+                        Añadir al carrito
+                    </button>
+                </div>
+
+
+                <div class="juego">
+                    <img src="https://gaming-cdn.com/images/products/15506/orig/grand-theft-auto-vi-playstation-5-playstation-store-cover.jpg?v=1794933052" alt="GTA VI">
+
+                    <h3>GTA VI</h3>
+
+                    <p>Explora la ciudad de Vice City y vive diferentes atracos.</p>
+
+                    <p>Género: Acción</p>
+
+                    <p>Valoración: ⭐⭐⭐⭐⭐</p>                                      
+
+                    <p class="precio">100 €</p>
+
+                    <button onclick="añadirCarrito('GTA VI ', 100)">
+                        Añadir al carrito
+                    </button>
+                </div>
+
+
+                <div class="juego">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/page_bg_raw.jpg?t=1790290043" alt="Elden Ring">
+
+                    <h3>Elden Ring</h3>
+
+                    <p>Un juego de rol de acción que te lleva a un mundo abierto lleno de misterios y desafíos.</p>
+
+                    <p>Género: Acción</p>
+
+                    <p>Valoración: ⭐⭐⭐⭐⭐</p>                                      
+
+                    <p class="precio">59.99 €</p>
+
+                    <button onclick="añadirCarrito('Elden Ring', 59.99)">
+                        Añadir al carrito
+                    </button>
+                </div>
+
+                <div class="juego">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7OVoeZXOJV3f9Dp1IkUUi9VSD42ivXiU57KBxrYlXbjiQyJ55bdUQE0o&s=10" alt="Red Dead Redemption 2">
+
+    <h3>Red Dead Redemption 2</h3>
+
+    <p>Recorre el salvaje oeste americano junto a la banda de Van der Linde.</p>
+
+    <p>Género: Acción / Aventura</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">60 €</p>
+
+    <button onclick="añadirCarrito('Red Dead Redemption 2', 60)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuxiy6dwwOzy3ZM_6yxsKw4k9SXDSbj4gEb8Euykfg4D9ypW1CZxFc3EyX&s=10" alt="Cyberpunk 2077">
+
+    <h3>Cyberpunk 2077</h3>
+
+    <p>Adéntrate en Night City, una megalópolis obsesionada con el poder y el glamour.</p>
+
+    <p>Género: RPG / Acción</p>
+
+    <p>Valoración: ⭐⭐⭐⭐</p>
+
+    <p class="precio">50 €</p>
+
+    <button onclick="añadirCarrito('Cyberpunk 2077', 50)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://static.bandainamcoent.eu/high/the-witcher/the-witcher-3-wild-hunt/00-page-setup/tw3-new-header-mobile.jpg" alt="The Witcher 3: Wild Hunt">
+
+    <h3>The Witcher 3: Wild Hunt</h3>
+
+    <p>Caza monstruos por contrato en un mundo de fantasía oscura lleno de decisiones.</p>
+
+    <p>Género: RPG / Mundo Abierto</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">40 €</p>
+
+    <button onclick="añadirCarrito('The Witcher 3: Wild Hunt', 40)">
+        Añadir al carrito
+    </button>
+</div>
+
+
+<div class="juego">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyOL43Ll4iazz66IaklPvObFqLmXnOsKR10Z-H8rJcvtKwpBgrCrA7c850&s=10" alt="God of War Ragnarök">
+
+    <h3>God of War Ragnarök</h3>
+
+    <p>Acompaña a Kratos y Atreus por los Nueve Reinos antes de la batalla final.</p>
+
+    <p>Género: Acción / Aventura</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">70 €</p>
+
+    <button onclick="añadirCarrito('God of War Ragnarök', 70)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://cdn2.unrealengine.com/egs-marvelsspiderman2-insomniacgamesnixxessoftware-g1c-01-1920x1080-789e5bf63987.jpg?resize=1&w=1280&h=720&quality=medium" alt="Marvel's Spider-Man 2">
+
+    <h3>Marvel's Spider-Man 2</h3>
+
+    <p>Balancéate por Nueva York controlando a Peter Parker y Miles Morales contra Venom.</p>
+
+    <p>Género: Acción / Aventura</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">80 €</p>
+
+    <button onclick="añadirCarrito('Marvel\'s Spider-Man 2', 80)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd7ZeLiKoZHP6GTX-7oF-DoIop-kGte0Oo80I8IzV2LVonk_Wt37LMyPo&s=10" alt="EA Sports FC 25">
+
+    <h3>EA Sports FC 25</h3>
+
+    <p>Disfruta del fútbol realista con clubes oficiales, Ultimate Team y el modo Rush 5v5.</p>
+
+    <p>Género: Deportes</p>
+
+    <p>Valoración: ⭐⭐⭐⭐</p>
+
+    <p class="precio">70 €</p>
+
+    <button onclick="añadirCarrito('EA Sports FC 25', 70)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwkBaMiXb87-HItNeYSzMf5lzq-7Sw6WmiWbL50Z0DULdMm0ZZE7BtLM6C&s=10" alt="Resident Evil 4 Remake">
+
+    <h3>Resident Evil 4 Remake</h3>
+
+    <p>Sobrevive a una aldea europea infestada mientras intentas rescatar a la hija del presidente.</p>
+
+    <p>Género: Terror / Supervivencia</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">40 €</p>
+
+    <button onclick="añadirCarrito('Resident Evil 4 Remake', 40)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://i0.wp.com/simracer.es/app/uploads/2026/05/la-actualizacion-de-junio-de-gran-turismo-7-suma-cuatro-hypercar-del-wec-y-un-safety-car-el-11-de-junio_01.webp?fit=1280%2C720&ssl=1" alt="Gran Turismo 7">
+
+    <h3>Gran Turismo 7</h3>
+
+    <p>Colecciona cientos de coches y compite en circuitos legendarios con simulación realista.</p>
+
+    <p>Género: Carreras</p>
+
+    <p>Valoración: ⭐⭐⭐⭐</p>
+
+    <p class="precio">65 €</p>
+
+    <button onclick="añadirCarrito('Gran Turismo 7', 65)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/7632cad333d97c16732658710b35010a2e165413/page_bg_raw.jpg?t=1790708992" alt="Hogwarts Legacy">
+
+    <h3>Hogwarts Legacy</h3>
+
+    <p>Vive tu propia historia como estudiante de magia en el castillo de Hogwarts del siglo XIX.</p>
+
+    <p>Género: RPG / Aventura</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">55 €</p>
+
+    <button onclick="añadirCarrito('Hogwarts Legacy', 55)">
+        Añadir al carrito
+    </button>
+</div>
+
+<div class="juego">
+    <img src="https://store-images.s-microsoft.com/image/apps.34402.14545480955348978.6df932ed-6670-40c9-9a84-fc164557d4ec.635b23a8-4ec7-44bd-b0ba-bc07c9b9ebb6" alt="Ark">
+
+    <h3>Ark</h3>
+
+    <p>Descubre un mundo prehistórico donde podrás domesticar y montar dinosaurios.</p>
+
+    <p>Género: RPG / Aventura</p>
+
+    <p>Valoración: ⭐⭐⭐⭐⭐</p>
+
+    <p class="precio">75 €</p>
+
+    <button onclick="añadirCarrito('Ark', 75)">
+        Añadir al carrito
+    </button>
+</div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>BlueShop © 2026</p>
+
+        <p>Política de privacidad | Contacto</p>
+
+    </footer>
+    
+                                                          
+    <script src="script.js"></script>
+
+</body>
+</html>
